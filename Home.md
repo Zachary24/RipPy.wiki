@@ -1,3 +1,3 @@
-[Configure RipPy](https://github.com/Zachary24/RipPy/wiki/Configure-RipPy)
+* _**### [Configure RipPy](https://github.com/Zachary24/RipPy/wiki/Configure-RipPy)**``******_
 
-[Supported Websites](https://github.com/Zachary24/RipPy/wiki/Supported-Websites)
+* _**### [Supported Websites](https://github.com/Zachary24/RipPy/wiki/Supported-Websites)**``******_
