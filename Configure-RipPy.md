@@ -1,4 +1,3 @@
-
 | Function  | Description |
 | ------------- | ------------- |
 | instaUser  | Username of your Instagram account  |
