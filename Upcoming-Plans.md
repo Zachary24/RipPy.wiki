@@ -12,4 +12,6 @@
 * Crontab
 * Make each Ripper it's own script
 
-
+## Separate Directories for Youtube channels and playlists
+* Update initialSetup.py
+* Update youtube-dl downloader
