@@ -8,3 +8,8 @@
 
 ## Ask if ytdlhandlerTemplate should be used
 
+## Archive every x hours
+* Crontab
+* Make each Ripper it's own script
+
+
