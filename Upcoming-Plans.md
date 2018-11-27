@@ -1,5 +1,3 @@
-### Features
-
 ## Config Editor for non unix machines (Windows)
 * Ask for machine OS in config.json.
 * Use os wide compatible editor.
