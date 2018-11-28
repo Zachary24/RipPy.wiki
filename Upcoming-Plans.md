@@ -15,3 +15,5 @@
 ## Separate Directories for Youtube channels and playlists
 * Update initialSetup.py
 * Update youtube-dl downloader
+
+## Batch file option for Reddit Ripper
