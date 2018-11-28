@@ -17,3 +17,5 @@
 * Update youtube-dl downloader
 
 ## Batch file option for Reddit Ripper
+
+# Add exception (Error notifications) for out of index selections
