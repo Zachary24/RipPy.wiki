@@ -3,5 +3,8 @@
 * WGET
 * Wikipedia Tables [Default: OFF | Beta]
 * Reddit
-  * GFYCAT
-* IMGUR
+  * Gfycat
+  * Imgur
+  * Reddit
+* Imgur
+* Gfycat
