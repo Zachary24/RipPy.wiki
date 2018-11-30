@@ -6,5 +6,6 @@
   * Gfycat
   * Imgur
   * Reddit
+  * Twimg
 * Imgur
 * Gfycat
