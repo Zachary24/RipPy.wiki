@@ -16,9 +16,6 @@
 * Update initialSetup.py
 * Update youtube-dl downloader
 
-## Batch file option for Reddit Ripper
-* In Progress
-
 ## Add exception (Error notifications) for out of index selections (Program-Wide)
 
 ## Default download path in config.json, or ask for new path every time.
