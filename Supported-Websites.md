@@ -7,5 +7,6 @@
   * Imgur
   * Reddit
   * Twimg
+  * [Most other file Hosts] 
 * Imgur
 * Gfycat
