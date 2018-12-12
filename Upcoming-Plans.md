@@ -16,6 +16,10 @@
 * Update initialSetup.py
 * Update youtube-dl downloader
 
+## Select from batch files (Or provide one)
+* Instagram
+* Youtube
+
 ## Add exception (Error notifications) for out of index selections (Program-Wide)
 
 ## Default download path in config.json, or ask for new path every time.
