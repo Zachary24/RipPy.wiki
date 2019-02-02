@@ -1,12 +1,11 @@
 * Youtube (and all other youtube-dl supported sites.. [see all](https://rg3.github.io/youtube-dl/supportedsites.html))
+* Reddit
 * Instagram (Posts + Stories)
+* Public Snapchat Stories
 * WGET
 * Wikipedia Tables [Default: OFF | Beta]
-* Reddit
-  * Gfycat
-  * Imgur
-  * Reddit
-  * Twimg
-  * [Most other file Hosts] 
 * Imgur
 * Gfycat
+
+# Soon
+* Instagram Live Streams
