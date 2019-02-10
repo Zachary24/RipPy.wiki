@@ -1,6 +1,7 @@
 # Soon
 ### Add exception (Error notifications) for out of index selections (Program-Wide)
 ### Set new default path in config.json
+### Custom download folders / activaley choose directories
 ### Select from batch files (Or provide one)
 * Youtube
 
