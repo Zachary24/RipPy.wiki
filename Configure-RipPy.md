@@ -11,4 +11,3 @@
 | ytdlPass  | Password for login (Youtube)  |
 | wgetHandlers  | Default handlers (options/ARGS) used when downloading via wget  |
 | wikiStatus  | {True/False} Alow download of wiki tables, Default-False,(Semi-Functional)  |
-| configStatus  | {True/False} Alow editing of config.json inside of RipPy, Unix only, Default-False  |
