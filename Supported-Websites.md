@@ -5,7 +5,8 @@
 * WGET
 * Wikipedia Tables [Default: OFF | Beta]
 * Imgur
-* Gfycat
+* Google Image Results
 
 # Soon
 * Instagram Live Streams
+* Gfycat
