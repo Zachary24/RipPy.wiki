@@ -2,7 +2,6 @@
 ### Add exception (Error notifications) for out of index selections (Program-Wide)
 ### Set new default path in config.json
 ### Custom download folders / activaley choose directories
-### Deprication of multiple history files for Youtube-DL
 ### Select from batch files (Or provide one)
 * Youtube
 
