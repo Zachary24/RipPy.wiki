@@ -2,6 +2,7 @@
 ### Add exception (Error notifications) for out of index selections (Program-Wide)
 ### Set new default path in config.json
 ### Custom download folders / activaley choose directories
+### Reddit: Log dates sraped into SQL DB; Give option to do 1:1 URL copy; or DateAfter copy
 ### Select from batch files (Or provide one)
 * Youtube
 
